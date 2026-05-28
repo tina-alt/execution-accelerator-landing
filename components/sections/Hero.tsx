@@ -122,7 +122,8 @@ export function Hero() {
             transition={{ duration: 0.7, ease, delay: 0.55 }}
             className="mt-5 font-sans font-500 text-[16px] sm:text-[18px] leading-snug max-w-[520px]"
           >
-            In 12 weeks you transform from AI Zero to AI Hero.{" "}
+            In 12 weeks you transform from AI Zero to AI Hero.
+            <br />
             <span className="text-[var(--gold)]">Guaranteed.</span>
           </motion.p>
 
